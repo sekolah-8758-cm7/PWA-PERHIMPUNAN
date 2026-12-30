@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#143b36">
+  <meta name="description" content="Catatan Perhimpunan Mingguan Sekolah SJK(C) Chung Hua Tatau.">
+  <title>CATATAN PERHIMPUNAN MINGGUAN SEKOLAH</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <div class="crest"><img src="./icons/logo-sekolah.png" alt="Logo SJK(C) Chung Hua Tatau"></div>
+      <div class="school">
+        <span class="school-kicker">SEKOLAH JENIS KEBANGSAAN (CINA)</span>
+        <strong>CHUNG HUA TATAU</strong>
+        <span class="school-place">TATAU · SARAWAK</span>
+      </div>
+      <button id="installBtn" class="install-btn" type="button" hidden><span aria-hidden="true">↓</span> Pasang App</button>
+    </header>
+
+    <section class="intro">
+      <div class="intro-label"><span></span> SISTEM DOKUMENTASI SEKOLAH</div>
+      <h1>Catatan<br><em>Perhimpunan</em><br>Mingguan Sekolah</h1>
+      <p>Rekod perhimpunan dan dokumentasi sekolah dalam satu akses yang mudah.</p>
+      <div class="intro-meta"><b>CHUNG HUA TATAU</b><span>•</span><span>REKOD RASMI SEKOLAH</span></div>
+    </section>
+
+    <section class="menu" aria-label="Menu utama">
+      <a class="menu-item report" href="https://sekolah-8758-cm7.github.io/Jana-laporan-perhimpunan/" target="_blank" rel="noopener noreferrer">
+        <div class="menu-number">01</div>
+        <div class="menu-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M14 7h15l9 9v25H14z"/><path d="M29 7v10h9M20 25h12M20 31h12M20 37h8"/></svg>
+        </div>
+        <div class="menu-copy">
+          <span class="menu-type">PENGISIAN MAKLUMAT</span>
+          <h2>Isi Laporan</h2>
+          <p>Lengkapkan catatan, maklumat perhimpunan dan dokumentasi bergambar.</p>
+          <span class="menu-action">BUKA SISTEM <b>↗</b></span>
+        </div>
+      </a>
+
+      <a class="menu-item archive" href="https://drive.google.com/drive/folders/1v13ATtM8b9QNmHMZgCGPOrkR5I8Ar67o" target="_blank" rel="noopener noreferrer">
+        <div class="menu-number">02</div>
+        <div class="menu-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M6 15a4 4 0 0 1 4-4h10l4 5h14a4 4 0 0 1 4 4v17H6z"/><path d="M6 21h36"/></svg>
+        </div>
+        <div class="menu-copy">
+          <span class="menu-type">SIMPANAN & RUJUKAN</span>
+          <h2>Dokumentasi</h2>
+          <p>Akses folder simpanan laporan perhimpunan dan bahan sokongan.</p>
+          <span class="menu-action">BUKA GOOGLE DRIVE <b>↗</b></span>
+        </div>
+      </a>
+    </section>
+
+    <aside class="reminder">
+      <span class="reminder-mark">i</span>
+      <p><strong>Perhatian</strong> — Sila gunakan akaun Google yang telah diberikan kebenaran akses untuk melihat dokumentasi.</p>
+    </aside>
+
+    <footer><span>© SJK(C) CHUNG HUA TATAU</span><span>CATATAN PERHIMPUNAN MINGGUAN SEKOLAH</span></footer>
+  </main>
+
+  <div id="installHelp" class="install-help" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden>
+    <div class="help-panel">
+      <button class="close-help" id="closeHelp" type="button" aria-label="Tutup">×</button>
+      <div class="help-symbol">＋</div>
+      <h2 id="helpTitle">Pasang pada telefon</h2>
+      <p id="helpText">Untuk menambah aplikasi ini ke skrin utama, buka menu pelayar dan pilih “Add to Home Screen” atau “Install app”.</p>
+      <button id="okHelp" class="ok-btn" type="button">Faham</button>
+    </div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
